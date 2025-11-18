@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "doneWithIt",
+    "orientation": "portrait",
     "slug": "doneWithIt",
     "version": "1.0.0"
   }
